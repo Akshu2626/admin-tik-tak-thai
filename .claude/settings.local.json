@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run:*)",
+      "Bash(npx tsc:*)",
+      "Bash(prettier:*)",
+      "Bash(npx prettier:*)",
+      "Bash(yarn validate:*)"
+    ]
+  }
+}
